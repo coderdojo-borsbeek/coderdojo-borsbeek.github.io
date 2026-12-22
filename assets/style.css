@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#f4f6f8;color:#1c2430}
+header{background:#1c2430;padding:.8rem 1rem}
+header a{color:#fff;text-decoration:none;font-weight:bold}
+main{max-width:60rem;margin:auto;padding:1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:1rem}
+.card{display:block;background:#fff;color:inherit;text-decoration:none;border:2px solid #ccd;border-top-width:10px;border-radius:12px;padding:.8rem}
+.card:hover,.card:focus{box-shadow:0 4px 14px #0003}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.card h3{margin:.5rem 0}
+.card.wit{border-top-color:#fff;outline:1px solid #889}
+.card.geel{border-top-color:#f5c400}
+.card.zwart{border-top-color:#111}
+.tegel{text-align:center;font-size:3rem}
+.tegel h3{font-size:1.2rem}
+.band{padding:.4rem .8rem;border-radius:8px;border:2px solid #889;font-size:1.1rem}
+.band.wit{background:#fff}
+.band.geel{background:#f5c400;border-color:#f5c400}
+.band.zwart{background:#111;border-color:#111;color:#fff}
+.niveau .leeg{opacity:.2;filter:grayscale(1)}
+.howto{display:inline-block;background:#1c64d9;color:#fff;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none}
