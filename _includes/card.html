@@ -1,0 +1,6 @@
+<a class="card {{ include.kleur }}" href="{% if include.project.link contains '://' %}{{ include.project.link }}{% else %}{{ include.project.link | relative_url }}{% endif %}">
+  <img src="{{ include.project.afbeelding | default: '/assets/img/robot.svg' | relative_url }}" alt="">
+  <h3>{{ include.project.titel }}</h3>
+  <p>{{ include.project.uitleg }}</p>
+  <span class="niveau" role="img" aria-label="niveau {{ include.project.niveau }} van 5">{% for i in (1..5) %}<span{% if i > include.project.niveau %} class="leeg"{% endif %}>🤖</span>{% endfor %}</span>
+</a>
