@@ -1,0 +1,7 @@
+title: Onze CoderDojo
+lang: nl-BE
+collections:
+  projecten:
+    output: false
+exclude:
+  - LEESMIJ.md
