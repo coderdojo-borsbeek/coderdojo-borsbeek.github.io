@@ -1,8 +1,9 @@
 ---
 titel: "Doolhof"
 categorie: scratch
-niveau: 2
-uitleg: "Voorbeeld: stuur je figuur naar de uitgang."
-link: "https://scratch.mit.edu/ideas"
+niveau: 3
+uitleg: "Stuur je figuur naar de uitgang. Gebruik je fantasie en maak een eigen remix"
+taal: Engels
+link: "https://scratch.mit.edu/projects/10128431"
 afbeelding: /assets/img/robot.svg
 ---
