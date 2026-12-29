@@ -1,7 +1,7 @@
 ---
 titel: "Pong 2 spelers"
 categorie: scratch
-niveau: 3
+niveau: 4
 uitleg: "Speel pong tegen elkaar"
 labels: [spel]
 link: "_projecten/pong.md"
