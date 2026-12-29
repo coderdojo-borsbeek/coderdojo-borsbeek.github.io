@@ -1,8 +1,10 @@
 ---
-titel: "Quizmaster"
+titel: "Wiskundevraagjes"
 categorie: scratch
 niveau: 3
-uitleg: "Voorbeeld: stel vragen en tel de punten."
-link: "https://scratch.mit.edu/ideas"
+uitleg: "Remix en laat zien dat je goed wiskunde kan!."
+taal: Engels
+labels: [muziek]
+link: "https://scratch.mit.edu/projects/1106220358"
 afbeelding: /assets/img/robot.svg
 ---

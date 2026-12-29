@@ -2,8 +2,9 @@
 titel: "Platformspel"
 categorie: scratch
 niveau: 4
-uitleg: "Voorbeeld: springen, zwaartekracht en levels."
+uitleg: "Springen, botsen en zwaartekracht."
 taal: Engels
-link: "https://scratch.mit.edu/ideas"
-afbeelding: /assets/img/robot.svg
+labels: [spel]
+link: "https://youtu.be/D16hTnDGweo?si=J8mTn6_jSOt6o3xl"
+afbeelding: /assets/img/platform.png
 ---

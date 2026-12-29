@@ -1,7 +1,23 @@
 <a class="card {{ include.kleur }}" href="{% if include.project.link contains '://' %}{{ include.project.link }}{% else %}{{ include.project.link | relative_url }}{% endif %}">
   <img src="{{ include.project.afbeelding | default: '/assets/img/robot.svg' | relative_url }}" alt="">
   <h3>{{ include.project.titel }}</h3>
+  
   {% if include.project.taal and include.project.taal != "Nederlands" %}<p><span style="background:#ffe3c2;border:1px solid #d9822b;border-radius:1rem;padding:.15rem .6rem;font-size:.85rem;font-weight:bold">🌐 {{ include.project.taal }}</span></p>{% endif %}
+  
+  {% if include.project.labels %}
+<p>
+  {% for label in include.project.labels %}
+    {% case label %}
+      {% when "spel" %}{% assign icoon = "🎲" %}
+      {% when "geluid" %}{% assign icoon = "🎵" %}
+      {% when "verhaal" %}{% assign icoon = "📖" %}
+      {% when "creatief" %}{% assign icoon = "🎨" %}
+      {% else %}{% assign icoon = "🏷️" %}
+    {% endcase %}
+    <span title="{{ label }}">{{ icoon }} {{ label }}</span>
+  {% endfor %}
+</p>
+{% endif %}
   <p>{{ include.project.uitleg }}</p>
   <span class="niveau" role="img" aria-label="niveau {{ include.project.niveau }} van 5">{% for i in (1..5) %}<span{% if i > include.project.niveau %} class="leeg"{% endif %}>🤖</span>{% endfor %}</span>
 </a>
